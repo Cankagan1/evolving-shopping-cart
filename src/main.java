@@ -9,5 +9,11 @@ public class main {
         double sonuc = indirim.hesapla(toplam);
 
         System.out.println("Sonuc: " + sonuc);
+    Siparis s = new Siparis();
+
+  s.ekle(new EmailObserver());
+    s.ekle(new SmsObserver());
+
+s.bildirimGonder("Sipariş alındı!");
     }
 }
