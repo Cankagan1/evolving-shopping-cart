@@ -1,11 +1,32 @@
-# Evrimleşen Sistem Ödevi
+# Evrimleşen Sistem – Tasarım Örüntüleri Projesi
 
-## Seçilen Konu
-D - E-Ticaret Sepeti
+## 🎯 Proje Amacı
+Bu proje, bir e-ticaret sepeti sisteminin tasarım problemlerini aşamalı olarak çözerek yazılım tasarım örüntülerinin gerçek bir sistem üzerindeki etkisini göstermeyi amaçlar.
 
-Bu konuyu seçtim çünkü indirim sistemleri zamanla büyüyen yapılardır.
-Yeni kampanyalar eklendikçe mevcut kodun bozulmaması gerekir.
+---
 
-## Proje Açıklaması
-Bu projede başlangıçta kötü tasarlanmış bir alışveriş sepeti sistemi oluşturulacaktır.
-Daha sonra tasarım örüntüleri ile sistem geliştirilecektir.
+## 🧩 Kullanılan Tasarım Örüntüleri
+
+### 🔹 Creational Patterns
+- Factory Method: İndirim nesnelerinin oluşturulmasını merkezi hale getirir.
+
+### 🔹 Structural Patterns
+- Decorator: İndirim davranışlarını dinamik olarak genişletir.
+- Facade: Sipariş sürecini sadeleştirir.
+
+### 🔹 Behavioral Patterns
+- Strategy: İndirim algoritmalarını birbirinden ayırır.
+- Observer: Sipariş durumunda bildirim mekanizması sağlar.
+
+---
+
+## 🧠 Mimari Yaklaşım
+Sistem SOLID prensiplerine özellikle:
+- Open/Closed Principle (OCP)
+- Single Responsibility Principle (SRP)
+
+uygun olacak şekilde evrimleştirilmiştir.
+
+---
+
+## ▶️ Projeyi Çalıştırma
